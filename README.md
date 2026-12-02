@@ -6,6 +6,8 @@ so they can be added as a normal dependency to a Python project.
 
 ```sh
 pip install public-regulated-data-types
+# or in a uv project
+uv add public-regulated-data-types
 ```
 
 ```python
@@ -27,6 +29,17 @@ This only works when building from source, so the prebuilt wheel has to be skipp
 pip install public-regulated-data-types --no-binary public-regulated-data-types -C ref=<commit|tag|branch>
 # or with uv
 uv pip install public-regulated-data-types --no-binary public-regulated-data-types -C ref=<commit|tag|branch>
+```
+
+In a uv project the ref can be pinned in the `pyproject.toml`:
+
+```toml
+[project]
+dependencies = ["public-regulated-data-types"]
+
+[tool.uv]
+no-binary-package = ["public-regulated-data-types"]
+config-settings-package = { public-regulated-data-types = { ref = "<commit|tag|branch>" } }
 ```
 
 ## How it works
