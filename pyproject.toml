@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64", "pycyphal~=1.27"]
+build-backend = "backend"
+backend-path = ["_build"]
+
+[project]
+name = "public-regulated-data-types"
+version = "0.0.1"
+description = "OpenCyphal public regulated data types compiled for pycyphal"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["pycyphal~=1.27"]
+
+[tool.setuptools]
+packages = []
